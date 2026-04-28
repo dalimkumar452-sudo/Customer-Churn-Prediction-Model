@@ -54,8 +54,8 @@ Customer-Churn-Prediction/
 Clone the Repo:
 
 Bash
-git clone [https://github.com/YOUR_GITHUB_USERNAME/Customer-Churn-Prediction.git](https://github.com/YOUR_GITHUB_USERNAME/Customer-Churn-Prediction.git)
-cd Customer-Churn-Prediction
+git clone [https://github.com/dalimkumar452-sudo/Customer-Churn-Prediction-Model.git/Customer-Churn-Prediction.git]
+
 Install Requirements:
 
 Bash
