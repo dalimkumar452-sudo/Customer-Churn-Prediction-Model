@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+.env
+*.joblib
+*.pkl
+.ipynb_checkpoints/
+data/raw/*.csv
